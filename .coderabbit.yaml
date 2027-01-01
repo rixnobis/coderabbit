@@ -1,0 +1,7 @@
+# CodeRabbit settings for every repository here without a .coderabbit.yaml of its own.
+# Reviews are automatic, except for the accounts listed: theirs are requested
+# with "@coderabbitai full review".
+reviews:
+  auto_review:
+    ignore_usernames:
+      - "nicolasnoble"
